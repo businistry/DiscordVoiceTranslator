@@ -1,0 +1,24 @@
+{
+  "name": "discord-voice-translator-realtime",
+  "version": "1.0.0",
+  "description": "Discord voice translator built on the OpenAI Realtime API: a single streaming speech-to-speech hop instead of a transcribe -> translate -> speak cascade.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "register": "node src/register-commands.js",
+    "probe": "node src/probe.js"
+  },
+  "dependencies": {
+    "@discordjs/voice": "^0.18.0",
+    "@noble/ciphers": "^2.2.0",
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.7",
+    "opusscript": "^0.0.8",
+    "prism-media": "^1.3.5",
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
